@@ -1,7 +1,7 @@
 # Config Setting
 
 Detailed info about the setting of this mod.  
-Configure file is at`config/tippy.cfg`.   
+Configuration file is at`config/tippy.cfg`.   
 
 # Full view:    
 ```Config

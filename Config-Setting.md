@@ -3,7 +3,7 @@
 Detailed info about the setting of this mod.  
 Configure file is at`config/tippy.cfg`.   
 
-Full view:    
+# Full view:    
 ```Config
 # Configuration file  
 behavior {  
@@ -29,7 +29,7 @@ position {
 }
 ```
 
-## What does it means？
+# What does it means？
 
 - `switchInterval` : This is a setting that manage the duration of a tip displaying on the screen. (The unit of this value is **seconds**. Defalut is 10s.)
 - `contentColor` : Manage your content color. (Use decimal color codes. Default is white.) 

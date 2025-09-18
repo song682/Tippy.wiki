@@ -1,6 +1,6 @@
 # Escape sequences
 
-Now we support escape sequences formated as below. (Be similar to original.)
+After v1.6.2, now we support escape sequences formated as below. (Be similar to original.)
 
 |Type|Expression [Format]|
 |---:|:---|

@@ -7,7 +7,8 @@ Configuration file is at`config/tippy.cfg`.
 ```Config
 # Configuration file  
 behavior {  
-    # Tip switch interval in seconds [range: 1 ~ 3600, default: 10]      I:switchInterval=10  
+    # Tip switch interval in seconds [range: 1 ~ 3600, default: 10]   
+I:switchInterval=10  
 }  
   
   
